@@ -1,0 +1,127 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter Display Black,84,&H00FFFFFF&,&H00FFFFFF&,&H00000000&,&H90000000&,0,0,0,0,100,100,0,0,1,9,4,2,60,60,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:00.30,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Linke {\c&H00FFFFFF&}wie {\c&H00FFFFFF&}du
+Dialogue: 0,0:00:00.30,0:00:00.44,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Linke {\c&H003CC8FF&}wie {\c&H00FFFFFF&}du
+Dialogue: 0,0:00:00.44,0:00:00.62,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Linke {\c&H00FFFFFF&}wie {\c&H003CC8FF&}du
+Dialogue: 0,0:00:00.62,0:00:00.84,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs79}{\c&H003CC8FF&}machen {\c&H00FFFFFF&}auf {\c&H00FFFFFF&}sympathisch
+Dialogue: 0,0:00:00.84,0:00:01.12,Sub,,0,0,0,,{\fs79}{\c&H00FFFFFF&}machen {\c&H003CC8FF&}auf {\c&H00FFFFFF&}sympathisch
+Dialogue: 0,0:00:01.12,0:00:01.90,Sub,,0,0,0,,{\fs79}{\c&H00FFFFFF&}machen {\c&H00FFFFFF&}auf {\c&H003CC8FF&}sympathisch
+Dialogue: 0,0:00:01.90,0:00:02.40,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs85}{\c&H003CC8FF&}aber {\c&H00FFFFFF&}versuchen {\c&H00FFFFFF&}ständig
+Dialogue: 0,0:00:02.40,0:00:02.72,Sub,,0,0,0,,{\fs85}{\c&H00FFFFFF&}aber {\c&H003CC8FF&}versuchen {\c&H00FFFFFF&}ständig
+Dialogue: 0,0:00:02.72,0:00:03.22,Sub,,0,0,0,,{\fs85}{\c&H00FFFFFF&}aber {\c&H00FFFFFF&}versuchen {\c&H003CC8FF&}ständig
+Dialogue: 0,0:00:03.22,0:00:03.40,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs82}{\c&H003CC8FF&}meine {\c&H00FFFFFF&}Haare {\c&H00FFFFFF&}anzufassen
+Dialogue: 0,0:00:03.40,0:00:03.84,Sub,,0,0,0,,{\fs82}{\c&H00FFFFFF&}meine {\c&H003CC8FF&}Haare {\c&H00FFFFFF&}anzufassen
+Dialogue: 0,0:00:03.84,0:00:05.07,Sub,,0,0,0,,{\fs82}{\c&H00FFFFFF&}meine {\c&H00FFFFFF&}Haare {\c&H003CC8FF&}anzufassen
+Dialogue: 0,0:00:05.07,0:00:05.56,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Linken {\c&H00FFFFFF&}wie {\c&H00FFFFFF&}dir
+Dialogue: 0,0:00:05.56,0:00:05.64,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Linken {\c&H003CC8FF&}wie {\c&H00FFFFFF&}dir
+Dialogue: 0,0:00:05.64,0:00:05.86,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Linken {\c&H00FFFFFF&}wie {\c&H003CC8FF&}dir
+Dialogue: 0,0:00:05.86,0:00:06.00,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}muss {\c&H00FFFFFF&}ich {\c&H00FFFFFF&}ständig
+Dialogue: 0,0:00:06.00,0:00:06.14,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}muss {\c&H003CC8FF&}ich {\c&H00FFFFFF&}ständig
+Dialogue: 0,0:00:06.14,0:00:06.46,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}muss {\c&H00FFFFFF&}ich {\c&H003CC8FF&}ständig
+Dialogue: 0,0:00:06.46,0:00:06.93,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}erklären
+Dialogue: 0,0:00:06.93,0:00:07.10,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}dass {\c&H00FFFFFF&}Afrika
+Dialogue: 0,0:00:07.10,0:00:07.58,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}dass {\c&H003CC8FF&}Afrika
+Dialogue: 0,0:00:07.58,0:00:07.82,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}kein {\c&H00FFFFFF&}Land {\c&H00FFFFFF&}ist
+Dialogue: 0,0:00:07.82,0:00:08.06,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}kein {\c&H003CC8FF&}Land {\c&H00FFFFFF&}ist
+Dialogue: 0,0:00:08.06,0:00:08.90,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}kein {\c&H00FFFFFF&}Land {\c&H003CC8FF&}ist
+Dialogue: 0,0:00:10.00,0:00:10.58,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Sie {\c&H00FFFFFF&}erzählen {\c&H00FFFFFF&}mir
+Dialogue: 0,0:00:10.58,0:00:11.14,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Sie {\c&H003CC8FF&}erzählen {\c&H00FFFFFF&}mir
+Dialogue: 0,0:00:11.14,0:00:11.30,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Sie {\c&H00FFFFFF&}erzählen {\c&H003CC8FF&}mir
+Dialogue: 0,0:00:11.30,0:00:12.14,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}ungefragt
+Dialogue: 0,0:00:12.14,0:00:12.52,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H003CC8FF&}dass {\c&H00FFFFFF&}sie {\c&H00FFFFFF&}nächstes {\c&H00FFFFFF&}Jahr
+Dialogue: 0,0:00:12.52,0:00:12.64,Sub,,0,0,0,,{\fs88}{\c&H00FFFFFF&}dass {\c&H003CC8FF&}sie {\c&H00FFFFFF&}nächstes {\c&H00FFFFFF&}Jahr
+Dialogue: 0,0:00:12.64,0:00:12.96,Sub,,0,0,0,,{\fs88}{\c&H00FFFFFF&}dass {\c&H00FFFFFF&}sie {\c&H003CC8FF&}nächstes {\c&H00FFFFFF&}Jahr
+Dialogue: 0,0:00:12.96,0:00:13.16,Sub,,0,0,0,,{\fs88}{\c&H00FFFFFF&}dass {\c&H00FFFFFF&}sie {\c&H00FFFFFF&}nächstes {\c&H003CC8FF&}Jahr
+Dialogue: 0,0:00:13.16,0:00:13.32,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}auf {\c&H00FFFFFF&}Safari {\c&H00FFFFFF&}sind
+Dialogue: 0,0:00:13.32,0:00:13.58,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}auf {\c&H003CC8FF&}Safari {\c&H00FFFFFF&}sind
+Dialogue: 0,0:00:13.58,0:00:14.61,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}auf {\c&H00FFFFFF&}Safari {\c&H003CC8FF&}sind
+Dialogue: 0,0:00:14.61,0:00:14.66,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Und {\c&H00FFFFFF&}checken
+Dialogue: 0,0:00:14.66,0:00:15.08,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Und {\c&H003CC8FF&}checken
+Dialogue: 0,0:00:15.08,0:00:15.32,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}immer {\c&H00FFFFFF&}noch {\c&H00FFFFFF&}nicht
+Dialogue: 0,0:00:15.32,0:00:15.54,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}immer {\c&H003CC8FF&}noch {\c&H00FFFFFF&}nicht
+Dialogue: 0,0:00:15.54,0:00:15.92,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}immer {\c&H00FFFFFF&}noch {\c&H003CC8FF&}nicht
+Dialogue: 0,0:00:15.92,0:00:16.08,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}dass {\c&H00FFFFFF&}Afrikanisch
+Dialogue: 0,0:00:16.08,0:00:16.88,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}dass {\c&H003CC8FF&}Afrikanisch
+Dialogue: 0,0:00:16.88,0:00:17.02,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}keine {\c&H00FFFFFF&}Sprache {\c&H00FFFFFF&}ist
+Dialogue: 0,0:00:17.02,0:00:17.50,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}keine {\c&H003CC8FF&}Sprache {\c&H00FFFFFF&}ist
+Dialogue: 0,0:00:17.50,0:00:18.34,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}keine {\c&H00FFFFFF&}Sprache {\c&H003CC8FF&}ist
+Dialogue: 0,0:00:18.47,0:00:19.06,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Linke {\c&H00FFFFFF&}wie {\c&H00FFFFFF&}du
+Dialogue: 0,0:00:19.06,0:00:19.20,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Linke {\c&H003CC8FF&}wie {\c&H00FFFFFF&}du
+Dialogue: 0,0:00:19.20,0:00:19.36,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Linke {\c&H00FFFFFF&}wie {\c&H003CC8FF&}du
+Dialogue: 0,0:00:19.36,0:00:19.78,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}heucheln {\c&H00FFFFFF&}Mitleid
+Dialogue: 0,0:00:19.78,0:00:20.48,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}heucheln {\c&H003CC8FF&}Mitleid
+Dialogue: 0,0:00:20.48,0:00:20.90,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}machen {\c&H00FFFFFF&}Selfies
+Dialogue: 0,0:00:20.90,0:00:21.64,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}machen {\c&H003CC8FF&}Selfies
+Dialogue: 0,0:00:21.64,0:00:22.28,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Hashtag
+Dialogue: 0,0:00:22.28,0:00:22.48,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Black {\c&H00FFFFFF&}Lives {\c&H00FFFFFF&}Matter
+Dialogue: 0,0:00:22.48,0:00:22.82,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Black {\c&H003CC8FF&}Lives {\c&H00FFFFFF&}Matter
+Dialogue: 0,0:00:22.82,0:00:23.33,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Black {\c&H00FFFFFF&}Lives {\c&H003CC8FF&}Matter
+Dialogue: 0,0:00:23.33,0:00:23.78,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs90}{\c&H003CC8FF&}Wir {\c&H00FFFFFF&}stehen {\c&H00FFFFFF&}zusammen
+Dialogue: 0,0:00:23.78,0:00:23.98,Sub,,0,0,0,,{\fs90}{\c&H00FFFFFF&}Wir {\c&H003CC8FF&}stehen {\c&H00FFFFFF&}zusammen
+Dialogue: 0,0:00:23.98,0:00:24.48,Sub,,0,0,0,,{\fs90}{\c&H00FFFFFF&}Wir {\c&H00FFFFFF&}stehen {\c&H003CC8FF&}zusammen
+Dialogue: 0,0:00:24.48,0:00:24.66,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}mit {\c&H00FFFFFF&}unseren {\c&H00FFFFFF&}Allies
+Dialogue: 0,0:00:24.66,0:00:25.00,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}mit {\c&H003CC8FF&}unseren {\c&H00FFFFFF&}Allies
+Dialogue: 0,0:00:25.00,0:00:25.77,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}mit {\c&H00FFFFFF&}unseren {\c&H003CC8FF&}Allies
+Dialogue: 0,0:00:25.77,0:00:26.02,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs93}{\c&H003CC8FF&}bald {\c&H00FFFFFF&}wird {\c&H00FFFFFF&}alles {\c&H00FFFFFF&}besser
+Dialogue: 0,0:00:26.02,0:00:26.22,Sub,,0,0,0,,{\fs93}{\c&H00FFFFFF&}bald {\c&H003CC8FF&}wird {\c&H00FFFFFF&}alles {\c&H00FFFFFF&}besser
+Dialogue: 0,0:00:26.22,0:00:26.50,Sub,,0,0,0,,{\fs93}{\c&H00FFFFFF&}bald {\c&H00FFFFFF&}wird {\c&H003CC8FF&}alles {\c&H00FFFFFF&}besser
+Dialogue: 0,0:00:26.50,0:00:27.60,Sub,,0,0,0,,{\fs93}{\c&H00FFFFFF&}bald {\c&H00FFFFFF&}wird {\c&H00FFFFFF&}alles {\c&H003CC8FF&}besser
+Dialogue: 0,0:00:27.97,0:00:28.44,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}20:15 {\c&H00FFFFFF&}Uhr
+Dialogue: 0,0:00:28.44,0:00:28.72,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}20:15 {\c&H003CC8FF&}Uhr
+Dialogue: 0,0:00:28.72,0:00:28.82,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}in {\c&H00FFFFFF&}Deutschland
+Dialogue: 0,0:00:28.82,0:00:29.51,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}in {\c&H003CC8FF&}Deutschland
+Dialogue: 0,0:00:29.51,0:00:29.90,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Vor {\c&H00FFFFFF&}der {\c&H00FFFFFF&}Streife
+Dialogue: 0,0:00:29.90,0:00:30.04,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Vor {\c&H003CC8FF&}der {\c&H00FFFFFF&}Streife
+Dialogue: 0,0:00:30.04,0:00:30.56,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Vor {\c&H00FFFFFF&}der {\c&H003CC8FF&}Streife
+Dialogue: 0,0:00:30.56,0:00:30.98,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}liegt {\c&H00FFFFFF&}'ne
+Dialogue: 0,0:00:30.98,0:00:31.10,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}liegt {\c&H003CC8FF&}'ne
+Dialogue: 0,0:00:31.10,0:00:31.54,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}schwarze {\c&H00FFFFFF&}Leiche
+Dialogue: 0,0:00:31.54,0:00:31.98,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}schwarze {\c&H003CC8FF&}Leiche
+Dialogue: 0,0:00:31.98,0:00:32.48,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Linke {\c&H00FFFFFF&}wie {\c&H00FFFFFF&}du
+Dialogue: 0,0:00:32.48,0:00:32.58,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Linke {\c&H003CC8FF&}wie {\c&H00FFFFFF&}du
+Dialogue: 0,0:00:32.58,0:00:32.70,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Linke {\c&H00FFFFFF&}wie {\c&H003CC8FF&}du
+Dialogue: 0,0:00:32.70,0:00:33.06,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}senken {\c&H00FFFFFF&}den {\c&H00FFFFFF&}Blick
+Dialogue: 0,0:00:33.06,0:00:33.18,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}senken {\c&H003CC8FF&}den {\c&H00FFFFFF&}Blick
+Dialogue: 0,0:00:33.18,0:00:33.42,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}senken {\c&H00FFFFFF&}den {\c&H003CC8FF&}Blick
+Dialogue: 0,0:00:33.42,0:00:33.70,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}und {\c&H00FFFFFF&}wechseln
+Dialogue: 0,0:00:33.70,0:00:34.10,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}und {\c&H003CC8FF&}wechseln
+Dialogue: 0,0:00:34.10,0:00:34.16,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}die {\c&H00FFFFFF&}Straßenseite
+Dialogue: 0,0:00:34.16,0:00:35.54,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}die {\c&H003CC8FF&}Straßenseite
+Dialogue: 0,0:00:35.93,0:00:36.52,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Ich {\c&H00FFFFFF&}kann {\c&H00FFFFFF&}dein
+Dialogue: 0,0:00:36.52,0:00:36.84,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Ich {\c&H003CC8FF&}kann {\c&H00FFFFFF&}dein
+Dialogue: 0,0:00:36.84,0:00:37.40,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Ich {\c&H00FFFFFF&}kann {\c&H003CC8FF&}dein
+Dialogue: 0,0:00:37.40,0:00:38.70,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs93}{\c&H003CC8FF&}Wohlfühl-Aktivismus
+Dialogue: 0,0:00:38.70,0:00:39.26,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs103}{\c&H003CC8FF&}nicht {\c&H00FFFFFF&}ernst {\c&H00FFFFFF&}nehmen
+Dialogue: 0,0:00:39.26,0:00:39.66,Sub,,0,0,0,,{\fs103}{\c&H00FFFFFF&}nicht {\c&H003CC8FF&}ernst {\c&H00FFFFFF&}nehmen
+Dialogue: 0,0:00:39.66,0:00:40.52,Sub,,0,0,0,,{\fs103}{\c&H00FFFFFF&}nicht {\c&H00FFFFFF&}ernst {\c&H003CC8FF&}nehmen
+Dialogue: 0,0:00:40.52,0:00:40.81,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Kevin
+Dialogue: 0,0:00:40.81,0:00:41.04,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}ich {\c&H00FFFFFF&}scheiß {\c&H00FFFFFF&}drauf
+Dialogue: 0,0:00:41.04,0:00:41.52,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}ich {\c&H003CC8FF&}scheiß {\c&H00FFFFFF&}drauf
+Dialogue: 0,0:00:41.52,0:00:42.28,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}ich {\c&H00FFFFFF&}scheiß {\c&H003CC8FF&}drauf
+Dialogue: 0,0:00:42.55,0:00:42.60,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Ich {\c&H00FFFFFF&}geh {\c&H00FFFFFF&}mit
+Dialogue: 0,0:00:42.60,0:00:42.78,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Ich {\c&H003CC8FF&}geh {\c&H00FFFFFF&}mit
+Dialogue: 0,0:00:42.78,0:00:42.90,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Ich {\c&H00FFFFFF&}geh {\c&H003CC8FF&}mit
+Dialogue: 0,0:00:42.90,0:00:43.14,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}meiner {\c&H00FFFFFF&}Hautfarbe
+Dialogue: 0,0:00:43.14,0:00:43.78,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}meiner {\c&H003CC8FF&}Hautfarbe
+Dialogue: 0,0:00:43.78,0:00:43.90,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs106}{\c&H003CC8FF&}für {\c&H00FFFFFF&}immer {\c&H00FFFFFF&}schlafen
+Dialogue: 0,0:00:43.90,0:00:44.10,Sub,,0,0,0,,{\fs106}{\c&H00FFFFFF&}für {\c&H003CC8FF&}immer {\c&H00FFFFFF&}schlafen
+Dialogue: 0,0:00:44.10,0:00:44.70,Sub,,0,0,0,,{\fs106}{\c&H00FFFFFF&}für {\c&H00FFFFFF&}immer {\c&H003CC8FF&}schlafen
+Dialogue: 0,0:00:44.70,0:00:45.02,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}Du {\c&H00FFFFFF&}ziehst
+Dialogue: 0,0:00:45.02,0:00:45.30,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}Du {\c&H003CC8FF&}ziehst
+Dialogue: 0,0:00:45.30,0:00:45.44,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs108}{\c&H003CC8FF&}nach {\c&H00FFFFFF&}dem {\c&H00FFFFFF&}Battle
+Dialogue: 0,0:00:45.44,0:00:45.60,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}nach {\c&H003CC8FF&}dem {\c&H00FFFFFF&}Battle
+Dialogue: 0,0:00:45.60,0:00:46.00,Sub,,0,0,0,,{\fs108}{\c&H00FFFFFF&}nach {\c&H00FFFFFF&}dem {\c&H003CC8FF&}Battle
+Dialogue: 0,0:00:46.00,0:00:46.20,Sub,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs124}{\c&H003CC8FF&}das {\c&H00FFFFFF&}Kleid {\c&H00FFFFFF&}aus
+Dialogue: 0,0:00:46.20,0:00:46.64,Sub,,0,0,0,,{\fs124}{\c&H00FFFFFF&}das {\c&H003CC8FF&}Kleid {\c&H00FFFFFF&}aus
+Dialogue: 0,0:00:46.64,0:00:47.42,Sub,,0,0,0,,{\fs124}{\c&H00FFFFFF&}das {\c&H00FFFFFF&}Kleid {\c&H003CC8FF&}aus
