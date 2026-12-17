@@ -11,7 +11,7 @@ CW = 540
 LOOK = 50  # look room: Davie looks left, Kevin looks right
 
 # source camera cuts (tracks are never smoothed across these)
-SHOTS = [0, 2.125, 5.208, 9.0, 14.333, 17.875, 23.5, 27.25, 30.0, 33.083, 40.083, 46.958, 51.6]
+SHOTS = [0, 2.125, 5.208, 9.0, 14.333, 17.875, 23.5, 27.25, 30.0, 33.083, 40.125, 46.958, 51.6]
 
 # host keyframes (time, x) read off the wide shots; refined to nearest small face
 HOST_KF = [(17.875, 560), (18.3, 560), (18.84, 560), (28.69, 600), (28.9, 600), (29.6, 636), (30.0, 636)]
@@ -22,7 +22,7 @@ PLAN = [
     (10.330, 12.569, 'M'), (12.569, 14.333, 'K'), (14.333, 17.875, 'D'), (17.875, 18.839, 'H'),
     (18.839, 22.421, 'D'), (22.421, 23.500, 'K'), (23.500, 27.250, 'D'), (27.250, 28.690, 'D'),
     (28.690, 30.000, 'H'), (30.000, 33.083, 'D'), (33.083, 34.512, 'D'), (34.512, 36.090, 'L'),
-    (36.090, 38.542, 'D'), (38.542, 40.083, 'K'), (40.083, 46.958, 'D'), (46.958, 48.200, 'K'),
+    (36.090, 38.542, 'D'), (38.542, 40.125, 'K'), (40.125, 46.958, 'D'), (46.958, 48.200, 'K'),
     (48.200, 50.900, 'C'), (50.900, 51.600, 'E'),
 ]
 
@@ -120,7 +120,7 @@ for a, b, tg in SPLIT:
         x = np.full(i1 - i0, 640.0)
     elif tg == 'E':  # Kevin bowing, Davie stepping in from the right
         x = np.interp(np.arange(i0, i1) / FPS, [50.9, 51.6], [860, 820])
-    x = gaussian_filter1d(x, sigma=5 if tg in 'DKHM' else 1, mode='nearest')
+    x = gaussian_filter1d(x, sigma=10 if tg in 'DKHM' else 1, mode='nearest')
     centre[i0:i1] = np.clip(x, CW / 2, 1280 - CW / 2)
     for i in range(i0, i1): label[i] = tg
 # within-shot focus changes: small lateral jumps read as glitches -> eased pan over one beat instead
